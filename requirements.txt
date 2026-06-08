@@ -1,0 +1,12 @@
+deepface
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+tf-keras          # Required for TensorFlow >= 2.16 (Keras 3 split)
+
+# Optional: faster MTCNN detection backend
+# mtcnn
+
+# deepface pulls in tensorflow automatically.
+# For GPU acceleration: pip install tensorflow[and-cuda]
+# For CPU-only:         pip install tensorflow-cpu
